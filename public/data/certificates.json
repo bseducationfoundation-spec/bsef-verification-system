@@ -1,0 +1,15 @@
+
+{
+  "certificates": [
+    {
+      "certificateNo": "BSEF-CCA-2026-0001",
+      "studentName": "Test Student",
+      "fatherName": "Test Father",
+      "course": "CCA",
+      "duration": "4 Months",
+      "issueDate": "2026-12-26",
+      "result": "Pass",
+      "status": "Valid"
+    }
+  ]
+}

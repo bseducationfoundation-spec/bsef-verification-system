@@ -65,12 +65,37 @@ export default function Home() {
   }
 
   const courses = [
-    "ACCA – Advanced Certificate Course in Computer Applications",
-    "CCA – Certificate in Computer Applications",
-    "English & Punjabi Stenography",
-    "Accounts (Tally)",
-    "Computer Hardware & Networking",
-  ];
+  {
+    name: "ACCA – Advanced Certificate Course in Computer Applications",
+    description:
+      "Learn Computer Fundamentals, MS Office, Operating System, HTML, C, C++ and Photoshop.",
+    duration: "12 Months (1 Year)",
+  },
+  {
+    name: "CCA – Certificate in Computer Applications",
+    description:
+      "Learn Computer Fundamentals, MS Office and Operating System.",
+    duration: "4 Months",
+  },
+  {
+    name: "English & Punjabi Stenography",
+    description:
+      "Learn English and Punjabi Shorthand, Typing and Transcription.",
+    duration: "6 Months",
+  },
+  {
+    name: "Accounts (Tally)",
+    description:
+      "Learn Accounting Fundamentals, Tally and GST.",
+    duration: "4 Months",
+  },
+  {
+    name: "Computer Hardware & Networking",
+    description:
+      "Learn Computer Hardware, Troubleshooting and Networking Fundamentals.",
+    duration: "6 Months",
+  },
+];
 
   return (
     <main className="site">
@@ -190,7 +215,18 @@ export default function Home() {
       <div className="course-icon">
         {["💻", "🖥️", "⌨️", "📊", "🔧"][index]}
       </div>
-      <h3>{course}</h3>
+
+      <div className="course-content">
+        <h3>{course.name}</h3>
+
+        <p className="course-description">
+          {course.description}
+        </p>
+
+        <p className="course-duration">
+          <b>Duration:</b> {course.duration}
+        </p>
+      </div>
     </div>
   ))}
 </div>
@@ -931,7 +967,59 @@ html {
   text-align: center;
   width: 100%;
 }
+/* COURSE DESCRIPTION AND DURATION */
 
+.course-card {
+  align-items: flex-start;
+}
+
+.course-icon {
+  min-width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+}
+
+.course-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.course-content h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #173d68;
+}
+
+.course-description {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0 0 12px;
+}
+
+.course-duration {
+  display: inline-block;
+  background: #eaf1fa;
+  color: #173d68;
+  padding: 7px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin: 0;
+}
+
+@media (max-width: 650px) {
+  .course-card {
+    align-items: flex-start;
+  }
+
+  .course-content h3 {
+    font-size: 16px;
+  }
+}
       `}</style>
 
     </main>

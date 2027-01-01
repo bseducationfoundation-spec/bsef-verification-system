@@ -201,6 +201,7 @@ export default function VerifyPage() {
 
                   {[
                     ["Certificate No", certificate.certificateNo],
+                    ["Enrollment No", certificate.enrollmentNo],
                     ["Student Name", certificate.studentName],
                     ["Father's Name", certificate.fatherName],
                     ["Course", certificate.course],
